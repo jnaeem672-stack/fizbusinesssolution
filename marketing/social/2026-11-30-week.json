@@ -27,7 +27,11 @@
         ],
         "cta": "fizbusinessolutions.com/blog"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-11-30-week/post-1-business-report-format.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-11-30-week/post-1-business-report-format.jpg",
+      "metricool": {
+        "status": "not scheduled",
+        "reason": "Metricool account limit reached for November (posts from 25 to 27 Nov failed with 'You have reached your Metricool account limit'). Publish manually or after the owner reviews the plan."
+      }
     },
     {
       "date": "2026-12-01",
@@ -48,7 +52,12 @@
         ],
         "cta": "fizbusinessolutions.com"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-11-30-week/post-2-marketing-help.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-11-30-week/post-2-marketing-help.jpg",
+      "metricool": {
+        "id": 445505918,
+        "uuid": "7350183008906526797",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-02",
@@ -81,7 +90,12 @@
         "note": "Deadline of 7+ days. Pay £135 to start and £135 on completion. Discounts do not stack.",
         "cta": "Instant price: fizbusinessolutions.com"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-11-30-week/post-3-dissertation-price-example.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-11-30-week/post-3-dissertation-price-example.jpg",
+      "metricool": {
+        "id": 445506193,
+        "uuid": "2864315660628347924",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-03",
@@ -103,7 +117,12 @@
         "cta": "fizbusinessolutions.com/blog",
         "numbered": true
       },
-      "image": "https://fizbusinessolutions.com/social/2026-11-30-week/post-4-supervisor-email-mistakes.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-11-30-week/post-4-supervisor-email-mistakes.jpg",
+      "metricool": {
+        "id": 445506225,
+        "uuid": "8177575658251766162",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-04",
@@ -126,7 +145,12 @@
         ],
         "cta": "fizbusinessolutions.com/ar"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-11-30-week/post-5-arabic-abstract.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-11-30-week/post-5-arabic-abstract.jpg",
+      "metricool": {
+        "id": 445506235,
+        "uuid": "6721316074713990297",
+        "status": "scheduled"
+      }
     }
   ],
   "gmb": {
@@ -134,7 +158,12 @@
     "time": "16:00 Asia/Karachi",
     "topic": "Literature review help service page",
     "link": "https://fizbusinessolutions.com/literature-review-help",
-    "text": "Literature review help for dissertations and theses\n\nRead dozens of papers and still cannot see how to turn them into an argument? FIZ Business Solutions (FIZBS) has supported university students in the UK and Saudi Arabia since 2015, and our Master's and PhD qualified experts know what markers expect from a review chapter: critical evaluation, clear synthesis and a research gap that leads into your research questions.\n\nYour expert can help you plan a search strategy in Google Scholar, Scopus, PubMed or EBSCO, set inclusion and exclusion criteria, organise sources into themes, strengthen your critical analysis, or review a full draft against your marking criteria.\n\nWe also guide systematic and scoping reviews, including the protocol, screening, quality appraisal with CASP checklists and an accurate PRISMA flow diagram.\n\nDissertation support starts from £30 per 1,000 words for deadlines of 7 days or more. New students get 10% off the first order, and you pay 50% to start and 50% on completion.\n\nSee the details and send your request: fizbusinessolutions.com/literature-review-help"
+    "text": "Literature review help for dissertations and theses\n\nRead dozens of papers and still cannot see how to turn them into an argument? FIZ Business Solutions (FIZBS) has supported university students in the UK and Saudi Arabia since 2015, and our Master's and PhD qualified experts know what markers expect from a review chapter: critical evaluation, clear synthesis and a research gap that leads into your research questions.\n\nYour expert can help you plan a search strategy in Google Scholar, Scopus, PubMed or EBSCO, set inclusion and exclusion criteria, organise sources into themes, strengthen your critical analysis, or review a full draft against your marking criteria.\n\nWe also guide systematic and scoping reviews, including the protocol, screening, quality appraisal with CASP checklists and an accurate PRISMA flow diagram.\n\nDissertation support starts from £30 per 1,000 words for deadlines of 7 days or more. New students get 10% off the first order, and you pay 50% to start and 50% on completion.\n\nSee the details and send your request: fizbusinessolutions.com/literature-review-help",
+    "metricool": {
+      "id": 445506246,
+      "uuid": "-1188899284825914118",
+      "status": "scheduled"
+    }
   },
   "metricoolBrandId": 7347569
 }
