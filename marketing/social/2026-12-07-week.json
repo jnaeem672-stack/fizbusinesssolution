@@ -26,7 +26,12 @@
         ],
         "cta": "fizbusinessolutions.com/blog"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-07-week/post-1-primary-vs-secondary.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-07-week/post-1-primary-vs-secondary.jpg",
+      "metricool": {
+        "id": 455466082,
+        "uuid": "7010550962453825551",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-08",
@@ -47,7 +52,12 @@
         ],
         "cta": "fizbusinessolutions.com"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-07-week/post-2-psychology-help.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-07-week/post-2-psychology-help.jpg",
+      "metricool": {
+        "id": 455466403,
+        "uuid": "-4718065188888820545",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-09",
@@ -80,7 +90,12 @@
         "note": "Per 1,000 words, deadline of 7+ days. Tracked changes in Word. Pay 50% to start and 50% on completion.",
         "cta": "Instant price: fizbusinessolutions.com"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-07-week/post-3-proofreading-prices.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-07-week/post-3-proofreading-prices.jpg",
+      "metricool": {
+        "id": 455466415,
+        "uuid": "-1817559176559768922",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-10",
@@ -103,7 +118,12 @@
         ],
         "cta": "fizbusinessolutions.com/blog"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-07-week/post-4-thematic-analysis.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-07-week/post-4-thematic-analysis.jpg",
+      "metricool": {
+        "id": 455466431,
+        "uuid": "-8415148923775401892",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-11",
@@ -126,7 +146,12 @@
         ],
         "cta": "fizbusinessolutions.com/ar"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-07-week/post-5-arabic-research-conclusion.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-07-week/post-5-arabic-research-conclusion.jpg",
+      "metricool": {
+        "id": 455466448,
+        "uuid": "-3395906545298747440",
+        "status": "scheduled"
+      }
     }
   ],
   "gmb": {
@@ -134,7 +159,12 @@
     "time": "16:00 Asia/Karachi",
     "topic": "Instant price calculator and price list",
     "link": "https://fizbusinessolutions.com",
-    "text": "Know your price before you order\n\nThe instant price calculator on the FIZ Business Solutions (FIZBS) website shows the price for your word count and deadline straight away, so there are no surprises. We have supported university students in the UK and Saudi Arabia since 2015, with Master's and PhD qualified experts across 115+ subjects.\n\nStandard rates for deadlines of 7 days or more:\n• Assignments and essays: from £20 per 1,000 words\n• Dissertations: from £30 per 1,000 words\n• Proofreading: from £12 (undergraduate), £15 (postgraduate) and £18 (PhD) per 1,000 words\n\nDeadlines of 3 to 6 days add 25%, and deadlines within 48 hours add 50%. New students get 10% off the first order, and longer orders get 10% off at 8,000+ words or 15% off at 15,000+ words (discounts do not stack).\n\nYou pay 50% to start and 50% on completion, by UK bank transfer in GBP or Saudi bank transfer in SAR.\n\nGet your instant price: fizbusinessolutions.com"
+    "text": "Know your price before you order\n\nThe instant price calculator on the FIZ Business Solutions (FIZBS) website shows the price for your word count and deadline straight away, so there are no surprises. We have supported university students in the UK and Saudi Arabia since 2015, with Master's and PhD qualified experts across 115+ subjects.\n\nStandard rates for deadlines of 7 days or more:\n• Assignments and essays: from £20 per 1,000 words\n• Dissertations: from £30 per 1,000 words\n• Proofreading: from £12 (undergraduate), £15 (postgraduate) and £18 (PhD) per 1,000 words\n\nDeadlines of 3 to 6 days add 25%, and deadlines within 48 hours add 50%. New students get 10% off the first order, and longer orders get 10% off at 8,000+ words or 15% off at 15,000+ words (discounts do not stack).\n\nYou pay 50% to start and 50% on completion, by UK bank transfer in GBP or Saudi bank transfer in SAR.\n\nGet your instant price: fizbusinessolutions.com",
+    "metricool": {
+      "id": 455466454,
+      "uuid": "-8977280034081256074",
+      "status": "scheduled"
+    }
   },
   "metricoolBrandId": 7347569
 }
