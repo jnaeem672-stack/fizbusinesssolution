@@ -26,7 +26,12 @@
         ],
         "cta": "fizbusinessolutions.com/blog"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-14-week/post-1-which-statistical-test.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-14-week/post-1-which-statistical-test.jpg",
+      "metricool": {
+        "id": 465266585,
+        "uuid": "7817996101445174794",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-15",
@@ -47,7 +52,12 @@
         ],
         "cta": "fizbusinessolutions.com"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-14-week/post-2-law-help.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-14-week/post-2-law-help.jpg",
+      "metricool": {
+        "id": 465266896,
+        "uuid": "-250066126085929852",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-16",
@@ -80,7 +90,12 @@
         "note": "Example: a 3,000-word assignment at £20 per 1,000 words. Pay 50% to start and 50% on completion.",
         "cta": "Instant price: fizbusinessolutions.com"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-14-week/post-3-book-early-january.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-14-week/post-3-book-early-january.jpg",
+      "metricool": {
+        "id": 465266979,
+        "uuid": "-6862257768434744953",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-17",
@@ -102,7 +117,12 @@
         ],
         "cta": "fizbusinessolutions.com"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-14-week/post-4-phd-application-documents.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-14-week/post-4-phd-application-documents.jpg",
+      "metricool": {
+        "id": 465266989,
+        "uuid": "-1819602027042355569",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-18",
@@ -126,7 +146,12 @@
         ],
         "cta": "fizbusinessolutions.com/ar"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-14-week/post-5-arabic-research-steps.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-14-week/post-5-arabic-research-steps.jpg",
+      "metricool": {
+        "id": 465267009,
+        "uuid": "5564092594251517829",
+        "status": "scheduled"
+      }
     }
   ],
   "gmb": {
@@ -134,7 +159,12 @@
     "time": "16:00 Asia/Karachi",
     "topic": "Research proposal help service page",
     "link": "https://fizbusinessolutions.com/research-proposal-help",
-    "text": "Research proposal help for Master's, MBA and PhD students\n\nA clear proposal is the foundation of a good dissertation or thesis. At FIZ Business Solutions (FIZBS), PhD-qualified experts help you turn a rough idea into a focused, well-structured proposal your supervisor can review with confidence. We have supported students in the UK and Saudi Arabia since 2015.\n\nTypical support includes:\n• Narrowing a broad topic into a focused research question\n• Aims, objectives and questions that link together\n• A short literature review that shows the research gap\n• Qualitative, quantitative or mixed methods\n• Sampling, data collection, research ethics and a realistic timeline\n• Referencing in Harvard, APA, MLA, IEEE or OSCOLA\n\nAssignment-level work starts from £20 per 1,000 words and dissertation work is £30 per 1,000 words for deadlines of 7 days or more. Deadlines of 3 to 6 days add 25%, and within 48 hours add 50%. New students get 10% off the first order. You pay 50% to start and 50% on completion, by UK bank transfer in GBP or Saudi bank transfer in SAR.\n\nSee the section-by-section proposal guide and get a price: fizbusinessolutions.com/research-proposal-help"
+    "text": "Research proposal help for Master's, MBA and PhD students\n\nA clear proposal is the foundation of a good dissertation or thesis. At FIZ Business Solutions (FIZBS), PhD-qualified experts help you turn a rough idea into a focused, well-structured proposal your supervisor can review with confidence. We have supported students in the UK and Saudi Arabia since 2015.\n\nTypical support includes:\n• Narrowing a broad topic into a focused research question\n• Aims, objectives and questions that link together\n• A short literature review that shows the research gap\n• Qualitative, quantitative or mixed methods\n• Sampling, data collection, research ethics and a realistic timeline\n• Referencing in Harvard, APA, MLA, IEEE or OSCOLA\n\nAssignment-level work starts from £20 per 1,000 words and dissertation work is £30 per 1,000 words for deadlines of 7 days or more. Deadlines of 3 to 6 days add 25%, and within 48 hours add 50%. New students get 10% off the first order. You pay 50% to start and 50% on completion, by UK bank transfer in GBP or Saudi bank transfer in SAR.\n\nSee the section-by-section proposal guide and get a price: fizbusinessolutions.com/research-proposal-help",
+    "metricool": {
+      "id": 465262552,
+      "uuid": "-5356650716167911639",
+      "status": "scheduled"
+    }
   },
   "metricoolBrandId": 7347569
 }
