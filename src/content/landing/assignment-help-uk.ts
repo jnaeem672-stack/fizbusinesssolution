@@ -3,7 +3,7 @@ import type { LandingContent } from './types';
 export const assignmentHelpUk: LandingContent = {
   slug: 'assignment-help-uk',
   locale: 'en',
-  updated: '2026-10-29',
+  updated: '2026-12-18',
   metaTitle: 'University Assignment Help UK | Expert Support from £20',
   metaDescription:
     'University assignment help for UK students from £20 per 1,000 words. Master\'s and PhD experts, 24/7 WhatsApp support and 10% off your first order.',
@@ -38,8 +38,8 @@ export const assignmentHelpUk: LandingContent = {
         'Coursework help for individual and group modules',
         'Research guidance and help finding credible academic sources',
         'Referencing in Harvard, APA, MLA, IEEE or OSCOLA',
-        'Data analysis support using SPSS, Excel, NVivo, Stata or Python',
-        'Proofreading from £12 per 1,000 words',
+        'Data analysis support using [SPSS](/spss-help), [Excel](/excel-data-analysis-help), [NVivo](/nvivo-thematic-analysis-help), Stata or [Python](/python-stata-help)',
+        '[Proofreading](/proofreading-editing-services) from £12 per 1,000 words',
       ],
     },
     {
@@ -89,7 +89,7 @@ export const assignmentHelpUk: LandingContent = {
     {
       heading: 'Common assignment mistakes that cost marks',
       paragraphs: [
-        'Many lost marks come from a handful of avoidable problems. Our experts point these out early so you can fix them before submission.',
+        'Many lost marks come from a handful of avoidable problems. In our experience across more than 10,000 student requests since 2015, the single most common reason a capable student lands a 2:2 instead of a 2:1 is description where the rubric asked for critical evaluation, followed closely by leaning on websites instead of peer-reviewed journals. Our experts point these out early so you can fix them before submission.',
       ],
       bullets: [
         'Describing theories or companies instead of analysing and evaluating them',
@@ -106,12 +106,12 @@ export const assignmentHelpUk: LandingContent = {
         "We support more than 115 subjects. Our strongest focus is business and management, which is why business assignment help is one of our most requested services, but we also support many other disciplines.",
       ],
       bullets: [
-        'Business, management and strategy',
-        'Marketing and digital marketing',
-        'Finance, accounting and economics',
-        'Health, nursing and social care',
-        'Law and criminology',
-        'Computing, IT and engineering',
+        '[Business, management](/business-management-assignment-help) and strategy',
+        '[Marketing](/marketing-assignment-help) and digital marketing',
+        '[Finance, accounting](/finance-accounting-assignment-help) and [economics](/economics-assignment-help)',
+        '[Health, nursing and social care](/healthcare-nursing-assignment-help)',
+        '[Law](/law-assignment-help) and criminology',
+        '[Computing, IT](/computing-it-assignment-help) and [engineering](/engineering-assignment-help)',
       ],
     },
     {
@@ -159,7 +159,7 @@ export const assignmentHelpUk: LandingContent = {
     {
       heading: 'Support at every level of study',
       paragraphs: [
-        "Our assignment help covers undergraduate and postgraduate study. Bachelor's students often come to us for essay help UK modules demand in first and second year, while Master's, MBA and PhD students tend to need deeper support with research, critical analysis and data work.",
+        "Our assignment help covers undergraduate and postgraduate study. Bachelor's students often come to us for the [essay help](/essay-help) UK modules demand in first and second year, while Master's, MBA and PhD students tend to need deeper support with research, critical analysis, [dissertations](/dissertation-help-uk) and [statistics](/statistics-assignment-help).",
         'Whatever your level, your expert adapts to the academic standard and marking criteria of your course. International students, including Saudi students studying in the UK, also use our help to get used to UK academic conventions such as critical writing and Harvard referencing.',
       ],
     },

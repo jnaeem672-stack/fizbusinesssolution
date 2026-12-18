@@ -3,7 +3,7 @@ import type { LandingContent } from './types';
 export const proofreadingEditingServices: LandingContent = {
   slug: 'proofreading-editing-services',
   locale: 'en',
-  updated: '2026-10-30',
+  updated: '2026-12-18',
   metaTitle: 'Proofreading Services UK | Academic Editing from £12',
   metaDescription:
     "Proofreading services UK students rely on, from £12 per 1,000 words. Tracked changes in Word, UK English and 10% off your first order. Get a price today.",
@@ -22,7 +22,7 @@ export const proofreadingEditingServices: LandingContent = {
   highlights: ['From £12 per 1,000 words', 'Tracked changes in Word', 'UK or US English', '100% confidential'],
   intro: [
     "Our proofreading services UK students use are designed for one simple goal: making sure markers notice your ideas, not your typing errors. Since 2015, FIZ Business Solutions (FIZBS) has supported more than 10,000 university students, and polishing finished drafts is one of the most common requests we receive.",
-    "Small slips add up. A missing apostrophe, a reference list that switches between formats or a sentence that runs for six lines can pull a strong piece of work down a grade band, because UK marking criteria usually reward clear communication and accurate presentation alongside argument.",
+    "Small slips add up. A missing apostrophe, a reference list that switches between formats or a sentence that runs for six lines can pull a strong piece of work down a grade band, because UK marking criteria usually reward clear communication and accurate presentation alongside argument. In the drafts we polish most often, it is rarely one big error that costs the grade band; it is a dozen small inconsistencies, UK and US spellings mixed together or a citation style that changes halfway, that together make strong work read as careless.",
     "Your document is checked by a Master's or PhD-qualified expert who understands academic writing in your field. Every edit is made with tracked changes in Microsoft Word, so you can see exactly what was changed, accept or reject each suggestion and learn from the patterns.",
     "Prices start from £12 per 1,000 words for Bachelor's work, £15 for Master's and £18 for PhD, and you can check your exact price on the instant calculator on this page.",
   ],
@@ -103,7 +103,7 @@ export const proofreadingEditingServices: LandingContent = {
       paragraphs: [
         "Academic conventions differ by field. A business report may use numbered headings, bullet points and an executive summary, while a law essay relies on OSCOLA footnotes and precise case names, and a nursing reflection is often written in the first person using a model such as Gibbs.",
         "Your expert has studied at Master's or PhD level, so they recognise technical terms, statistical notation such as p-values and confidence intervals, and discipline-specific phrasing. That means fewer unnecessary changes to correct terminology and more attention on genuine errors.",
-        "Our strongest focus is business, management, marketing, finance and accounting, and we also edit work in health, nursing, law, computing, engineering and many other subjects.",
+        "Our strongest focus is [business, management](/business-management-assignment-help), [marketing](/marketing-assignment-help), [finance and accounting](/finance-accounting-assignment-help), and we also edit work in [health and nursing](/healthcare-nursing-assignment-help), [law](/law-assignment-help), [computing](/computing-it-assignment-help), [engineering](/engineering-assignment-help) and many other subjects.",
       ],
     },
     {

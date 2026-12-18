@@ -3,7 +3,7 @@ import type { LandingContent } from './types';
 export const essayHelp: LandingContent = {
   slug: 'essay-help',
   locale: 'en',
-  updated: '2026-10-30',
+  updated: '2026-12-18',
   metaTitle: 'Essay Help UK | Expert Essay Support from £20',
   metaDescription:
     'Essay help UK from £20 per 1,000 words. Master\'s and PhD experts guide your structure, argument and referencing. 10% off your first order. Get a price now.',
@@ -68,7 +68,7 @@ export const essayHelp: LandingContent = {
         "The feedback UK students see most often is 'too descriptive'. Description summarises what a source says; critical analysis asks how strong it is, who it applies to and how it compares with other evidence.",
         "Your expert can help you question methodology, compare competing theories, spot gaps in the literature and explain why one interpretation is more convincing than another. For an argumentative essay, that also means engaging honestly with the best counterargument rather than a weak version of it.",
         "Useful prompts include: what assumptions does this author make, does the evidence still hold in a different context, and what would a critic of this view say?",
-        "Take a typical business question such as 'Evaluate the view that corporate social responsibility improves financial performance'. A descriptive answer lists studies; a critical one notes that results vary by industry and measurement method, then argues which evidence is most persuasive.",
+        "Take a typical [business](/business-management-assignment-help) question such as 'Evaluate the view that corporate social responsibility improves financial performance'. A descriptive answer lists studies; a critical one notes that results vary by industry and measurement method, then argues which evidence is most persuasive.",
       ],
     },
     {
@@ -96,7 +96,7 @@ export const essayHelp: LandingContent = {
     {
       heading: 'Common essay mistakes that cost marks',
       paragraphs: [
-        "When students ask us for essay help UK tutors have flagged in feedback, the same problems come up again and again. Most are fixable with a focused review before submission.",
+        "When students ask us for essay help UK tutors have flagged in feedback, the same problems come up again and again. In the thousands of essays we have reviewed since 2015, the gap between a 2:2 and a 2:1 is almost always critical analysis rather than effort: the student has read the sources but summarises them instead of weighing one against another. Most of these problems are fixable with a focused review before submission.",
       ],
       bullets: [
         'Answering a related question instead of the one actually set',
