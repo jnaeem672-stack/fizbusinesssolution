@@ -65,6 +65,8 @@ import { assignmentHelpBradford } from './assignment-help-bradford';
 import { hrmAssignmentHelp } from './hrm-assignment-help';
 import { economicsAssignmentHelp } from './economics-assignment-help';
 import { psychologyAssignmentHelp } from './psychology-assignment-help';
+import { sociologyAssignmentHelp } from './sociology-assignment-help';
+import { statisticsAssignmentHelp } from './statistics-assignment-help';
 import { educationAssignmentHelp } from './education-assignment-help';
 import { projectManagementAssignmentHelp } from './project-management-assignment-help';
 import { supplyChainLogisticsAssignmentHelp } from './supply-chain-logistics-assignment-help';
@@ -157,6 +159,8 @@ export const EN_LANDING_PAGES: LandingContent[] = [
   hrmAssignmentHelp,
   economicsAssignmentHelp,
   psychologyAssignmentHelp,
+  sociologyAssignmentHelp,
+  statisticsAssignmentHelp,
   educationAssignmentHelp,
   projectManagementAssignmentHelp,
   supplyChainLogisticsAssignmentHelp,
@@ -282,6 +286,8 @@ export const SUBJECT_LINKS: { label: string; href: string }[] = [
   { label: 'Supply Chain & Logistics', href: '/supply-chain-logistics-assignment-help' },
   { label: 'Healthcare & Nursing', href: '/healthcare-nursing-assignment-help' },
   { label: 'Psychology', href: '/psychology-assignment-help' },
+  { label: 'Sociology', href: '/sociology-assignment-help' },
+  { label: 'Statistics', href: '/statistics-assignment-help' },
   { label: 'Education', href: '/education-assignment-help' },
   { label: 'Law', href: '/law-assignment-help' },
   { label: 'Computing & IT', href: '/computing-it-assignment-help' },

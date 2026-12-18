@@ -27,7 +27,7 @@ export const ukUniversityGradingSystemPost: BlogPost = {
   category: `Study Skills`,
   excerpt: `A clear guide to the UK university grading system: what a First, 2:1, 2:2 and Third mean, how Master's distinction, merit and pass work, and how to move up a grade band.`,
   published: `2026-10-10`,
-  updated: `2026-11-14`,
+  updated: `2026-12-18`,
   intro: [
     `In the UK, a Master's merit is an overall mark of 60 to 69%, a distinction is 70% or above, and a pass is 50 to 59%. For undergraduate degrees, the same marks map to an Upper Second Class (a 2:1) at 60 to 69% and a First at 70% or above. In short, a merit and a 2:1 share the same band, while a distinction and a First both begin at 70%. The rest of this guide explains every grade band in full, with tables, worked examples and FAQs.`,
     `If you have just received your first marks at a British university, you may be surprised to see 62% described as a good result. The UK university grading system works very differently from systems where 90% or above is normal for strong students. In the UK, marks above 70% are typically reserved for excellent work, and very few students ever receive 85% or more.`,
@@ -250,6 +250,10 @@ export const ukUniversityGradingSystemPost: BlogPost = {
       paragraphs: [
         `If you are aiming to move up a grade band, FIZBS (FIZ Business Solutions) has supported students since 2015, with experts holding Master's and PhD qualifications across business, management, MBA, finance and many other subjects. Our team can give expert guidance on structure, critical analysis, referencing and proofreading, and help you understand your feedback and marking criteria.`,
         `You can message us on WhatsApp at any time, 24/7, and book a WhatsApp call with an expert before ordering. Guidance and feedback on assignments start from £20 per 1,000 words, proofreading from £12 per 1,000 words, and you get 10% off your first order. Everything is 100% confidential.`,
+      ],
+      links: [
+        { label: `Statistics assignment help`, href: `/statistics-assignment-help` },
+        { label: `Sociology assignment help`, href: `/sociology-assignment-help` },
       ],
     },
   ],
