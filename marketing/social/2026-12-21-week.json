@@ -26,7 +26,12 @@
         ],
         "cta": "fizbusinessolutions.com/blog"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-21-week/post-1-uk-marking-bands.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-21-week/post-1-uk-marking-bands.jpg",
+      "metricool": {
+        "id": 475954100,
+        "uuid": "-91053348450447460",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-22",
@@ -47,7 +52,12 @@
         ],
         "cta": "fizbusinessolutions.com"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-21-week/post-2-sociology-help.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-21-week/post-2-sociology-help.jpg",
+      "metricool": {
+        "id": 475954462,
+        "uuid": "-3723439729468944457",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-23",
@@ -68,7 +78,12 @@
         ],
         "cta": "fizbusinessolutions.com/contact"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-21-week/post-3-how-to-order.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-21-week/post-3-how-to-order.jpg",
+      "metricool": {
+        "id": 475954475,
+        "uuid": "1767726399555192910",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-24",
@@ -109,7 +124,12 @@
         "note": "Typical shares for a 10,000-word dissertation. Check your own handbook.",
         "cta": "fizbusinessolutions.com/blog"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-21-week/post-4-dissertation-chapter-split.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-21-week/post-4-dissertation-chapter-split.jpg",
+      "metricool": {
+        "id": 475954495,
+        "uuid": "-5469848672832237761",
+        "status": "scheduled"
+      }
     },
     {
       "date": "2026-12-25",
@@ -131,7 +151,12 @@
         ],
         "cta": "fizbusinessolutions.com/ar"
       },
-      "image": "https://fizbusinessolutions.com/social/2026-12-21-week/post-5-arabic-apa.jpg"
+      "image": "https://fizbusinessolutions.com/social/2026-12-21-week/post-5-arabic-apa.jpg",
+      "metricool": {
+        "id": 475954514,
+        "uuid": "-2304836523887539941",
+        "status": "scheduled"
+      }
     }
   ],
   "gmb": {
@@ -139,7 +164,12 @@
     "time": "16:00 Asia/Karachi",
     "topic": "Essay help service page",
     "link": "https://fizbusinessolutions.com/essay-help",
-    "text": "Essay help for UK university students\n\nA strong essay answers the exact question set, takes a clear position and supports it with evidence. At FIZ Business Solutions (FIZBS), Master's and PhD qualified experts have supported students in the UK and Saudi Arabia since 2015 with every type of university essay.\n\nWe support:\n• Argumentative, discursive and critical essays\n• Reflective essays that link experience to theory\n• Compare and contrast essays organised around clear criteria\n• Essay structure: introduction, main body and conclusion\n• Paragraphs built with the PEEL method\n• Moving from description to critical analysis\n• Referencing in Harvard, APA, MLA, IEEE, OSCOLA or Chicago\n\nEssays start from £20 per 1,000 words for deadlines of 7 days or more. Deadlines of 3 to 6 days add 25%, and within 48 hours add 50%. New students get 10% off the first order. You pay 50% to start and 50% on completion, by UK bank transfer in GBP or Saudi bank transfer in SAR.\n\nGet an instant price on the essay help page: fizbusinessolutions.com/essay-help"
+    "text": "Essay help for UK university students\n\nA strong essay answers the exact question set, takes a clear position and supports it with evidence. At FIZ Business Solutions (FIZBS), Master's and PhD qualified experts have supported students in the UK and Saudi Arabia since 2015 with every type of university essay.\n\nWe support:\n• Argumentative, discursive and critical essays\n• Reflective essays that link experience to theory\n• Compare and contrast essays organised around clear criteria\n• Essay structure: introduction, main body and conclusion\n• Paragraphs built with the PEEL method\n• Moving from description to critical analysis\n• Referencing in Harvard, APA, MLA, IEEE, OSCOLA or Chicago\n\nEssays start from £20 per 1,000 words for deadlines of 7 days or more. Deadlines of 3 to 6 days add 25%, and within 48 hours add 50%. New students get 10% off the first order. You pay 50% to start and 50% on completion, by UK bank transfer in GBP or Saudi bank transfer in SAR.\n\nGet an instant price on the essay help page: fizbusinessolutions.com/essay-help",
+    "metricool": {
+      "id": 475950267,
+      "uuid": "3233618138855196811",
+      "status": "scheduled"
+    }
   },
   "metricoolBrandId": 7347569
 }
