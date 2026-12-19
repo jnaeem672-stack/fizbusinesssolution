@@ -3,6 +3,7 @@ import type { LandingContent } from './types';
 export const assignmentHelpLeeds: LandingContent = {
   slug: 'assignment-help-leeds',
   locale: 'en',
+  updated: '2026-12-19',
   metaTitle: 'Assignment Help Leeds | Online Support from £20',
   metaDescription:
     "Assignment help Leeds students can use for essays, reports and dissertations. Master's and PhD experts, 24/7 WhatsApp and 10% off your first order.",
@@ -79,7 +80,7 @@ export const assignmentHelpLeeds: LandingContent = {
     {
       heading: 'Law and finance assignments in a professional services city',
       paragraphs: [
-        'Leeds has one of the largest groups of legal and financial firms in the UK outside London, and many students study law, accounting, finance and economics with a career in the city in mind. These subjects have their own conventions. Law problem questions follow a clear method, finance tasks combine calculations with interpretation, and both reward accurate use of authority and evidence.',
+        'Leeds has one of the largest groups of legal and financial firms in the UK outside London, and many students study [law](/law-assignment-help), [accounting and finance](/finance-accounting-assignment-help) and economics with a career in the city in mind. These subjects have their own conventions. Law problem questions follow a clear method, finance tasks combine calculations with interpretation, and both reward accurate use of authority and evidence.',
       ],
       bullets: [
         'Law problem questions using the IRAC method: issue, rule, application, conclusion',
@@ -94,19 +95,19 @@ export const assignmentHelpLeeds: LandingContent = {
       heading: 'Research-led essays and applied reports',
       paragraphs: [
         'The way you are assessed shapes how you should approach a task. In research-led modules, much of the credit comes from depth of reading: engaging with journal articles, comparing competing arguments and reaching a reasoned judgement. In applied modules, marks depend more on how well you use theory to analyse a real organisation and make practical recommendations.',
-        'Many students move between both styles in the same semester, for example a theory-heavy essay alongside a consultancy-style business report. Your expert reads your marking rubric first and suggests where to focus: wider reading, sharper application or a clearer structure.',
+        'Many students move between both styles in the same semester, for example a theory-heavy essay alongside a consultancy-style business report. In our experience, the most common mistake Leeds students make is carrying an essay habit into a law problem question or a finance report, writing around the issue instead of applying the method step by step. Your expert reads your marking rubric first and suggests where to focus: wider reading, sharper application or a clearer structure.',
       ],
     },
     {
       heading: 'What Leeds students ask us for',
       bullets: [
-        'Essays that need a sharper structure, argument or critical evaluation',
-        'Business reports, marketing plans and case studies on real organisations',
-        'Law problem questions and OSCOLA referencing',
-        'Accounting and finance tasks with clear workings',
-        'Reflective writing for nursing, education and placement modules',
-        'Computing and engineering coursework guidance',
-        'Proofreading from £12 per 1,000 words before you submit',
+        '[Essays](/essay-help) that need a sharper structure, argument or critical evaluation',
+        '[Business reports](/business-management-assignment-help), marketing plans and case studies on real organisations',
+        '[Law](/law-assignment-help) problem questions and OSCOLA referencing',
+        '[Accounting and finance](/finance-accounting-assignment-help) tasks with clear workings',
+        'Reflective writing for [nursing](/healthcare-nursing-assignment-help), education and placement modules',
+        '[Computing](/computing-it-assignment-help) and engineering coursework guidance',
+        '[Proofreading](/proofreading-editing-services) from £12 per 1,000 words before you submit',
       ],
     },
     {
@@ -125,7 +126,7 @@ export const assignmentHelpLeeds: LandingContent = {
       heading: 'Dissertation help Leeds final-year and Master\'s students use',
       paragraphs: [
         'The dissertation is usually the largest piece of work on your degree, and it often overlaps with exams, graduate job applications and, for international students, visa planning. Breaking it into stages makes it far more manageable.',
-        'Our experts can guide you on choosing a focused topic, writing a research proposal, structuring a literature review and justifying your methodology. If your project uses data, we support SPSS, Excel, NVivo, Stata and Python. Support costs £30 per 1,000 words, and our team has worked on more than 350 research projects.',
+        'Our experts can guide you on choosing a focused topic, writing a research proposal, structuring a literature review and justifying your methodology. If your project uses data, we support [SPSS](/spss-help), Excel, [NVivo](/nvivo-thematic-analysis-help), Stata and [Python](/python-stata-help). [Dissertation support](/dissertation-help-uk) costs £30 per 1,000 words, and our team has worked on more than 350 research projects.',
       ],
     },
     {

@@ -3,6 +3,7 @@ import type { LandingContent } from './types';
 export const assignmentHelpLondon: LandingContent = {
   slug: 'assignment-help-london',
   locale: 'en',
+  updated: '2026-12-19',
   metaTitle: 'Assignment Help London | Online Experts from £20',
   metaDescription:
     "Assignment help London students can fit around lectures, shifts and commutes. Master's and PhD experts on WhatsApp 24/7. Get 10% off your first order.",
@@ -29,7 +30,7 @@ export const assignmentHelpLondon: LandingContent = {
       heading: 'Support for students across London universities',
       paragraphs: [
         "London has one of the largest student populations in Europe, and the courses here are known for their demanding reading lists and high expectations for critical analysis. Students we support study at institutions such as UCL, King's College London, LSE, Imperial College London, Queen Mary University of London, the University of Westminster, the University of Greenwich, Middlesex University and Birkbeck. We are an independent service with no affiliation to any of these universities.",
-        "Each university sets its own marking criteria and preferred referencing style, so your expert works from the brief and rubric you share rather than a generic template. That is what makes our online assignment help useful in practice: the guidance is shaped around your module, not someone else's.",
+        "Each university sets its own marking criteria and preferred referencing style, so your expert works from the brief and rubric you share rather than a generic template. That is what makes our online [assignment help](/assignment-help-uk) useful in practice: the guidance is shaped around your module, not someone else's.",
       ],
     },
     {
@@ -137,7 +138,7 @@ export const assignmentHelpLondon: LandingContent = {
     {
       heading: 'Research-led essays or applied reports: what your London course expects',
       paragraphs: [
-        "London's universities do not all assess students in the same way, and recognising the style of your course is half the battle. At research-intensive institutions such as UCL, King's College London and LSE, many modules are built around long reading lists, theoretical debate and essays that reward a sustained critical argument. Markers often want to see you weigh competing authors against each other rather than simply summarise what they say.",
+        "London's universities do not all assess students in the same way, and recognising the style of your course is half the battle. At research-intensive institutions such as UCL, King's College London and LSE, many modules are built around long reading lists, theoretical debate and essays that reward a sustained critical argument. Markers often want to see you weigh competing authors against each other rather than simply summarise what they say. In our experience with London students, the most common slip is treating a research-led essay at UCL or LSE like a report, summarising sources instead of arguing between them, which quietly caps the grade.",
         "At universities with a strong applied or professional focus, such as the University of Westminster, Middlesex University, the University of Greenwich and the University of East London, assessments frequently take the form of business reports, case study analyses, portfolios and reflective pieces linked to industry. Here the challenge is usually applying a model correctly to a real organisation and presenting recommendations in a clear, practical format.",
         'An expert can help you read your brief the way a marker would:',
       ],
@@ -152,24 +153,24 @@ export const assignmentHelpLondon: LandingContent = {
       heading: 'Guidance for international students in London',
       paragraphs: [
         "London welcomes students from every part of the world, and adjusting to UK academic conventions can take time. Critical writing, building an argument from sources and referencing correctly are skills many international students are asked to master in their very first term.",
-        "Our experts can explain what UK markers look for, help you structure an essay or report clearly and show you how to use Harvard, APA, MLA, IEEE or OSCOLA referencing with confidence. Essay help London students request most often covers structure, critical evaluation and academic tone, and proofreading from £12 per 1,000 words is available when you want a final check on clarity and grammar.",
+        "Our experts can explain what UK markers look for, help you structure an essay or report clearly and show you how to use Harvard, APA, MLA, IEEE or OSCOLA referencing with confidence. [Essay help](/essay-help) London students request most often covers structure, critical evaluation and academic tone, and [proofreading](/proofreading-editing-services) from £12 per 1,000 words is available when you want a final check on clarity and grammar.",
       ],
     },
     {
       heading: 'Law, accounting and professional courses in London',
       paragraphs: [
         "London is a major centre for professional education. Law and business students at places like King's College London, LSE, Queen Mary and BPP's London campuses often work on problem questions, case notes, legal memos and professionally styled reports. These tasks follow conventions that differ from a standard essay, and OSCOLA referencing has its own detailed rules for cases, statutes and footnotes.",
-        "Our experts can guide you through the IRAC approach to problem questions, help you structure a legal memo or show you how to present financial analysis in the format an accounting or finance module expects. Finance and accounting are among our strongest subjects, which suits students on courses connected to the City's financial and professional services sector.",
+        "Our experts can guide you through the IRAC approach to problem questions in [law](/law-assignment-help), help you structure a legal memo or show you how to present financial analysis in the format an accounting or finance module expects. [Finance and accounting](/finance-accounting-assignment-help) are among our strongest subjects, which suits students on courses connected to the City's financial and professional services sector.",
       ],
     },
     {
       heading: 'Dissertation help London postgraduates rely on',
       paragraphs: [
-        "London is home to a large number of taught Master's and MBA programmes, many of them lasting just one year. That leaves a short window to plan, research and write up a dissertation, often over the summer when other commitments compete for attention.",
+        "London is home to a large number of taught Master's and MBA programmes, many of them lasting just one year. That leaves a short window to plan, research and write up a [dissertation](/dissertation-help-uk), often over the summer when other commitments compete for attention.",
       ],
       bullets: [
         'Research proposals, literature reviews and methodology chapters',
-        'Data analysis support in SPSS, Excel, NVivo, Stata or Python',
+        'Data analysis support in [SPSS](/spss-help), Excel, [NVivo](/nvivo-thematic-analysis-help), Stata or [Python](/python-stata-help)',
         'MBA assignment help London professionals use for strategy, finance and leadership modules',
         'Dissertation support at £30 per 1,000 words',
         "Guidance from Master's and PhD-qualified experts with 350+ research projects behind us",
@@ -191,7 +192,7 @@ export const assignmentHelpLondon: LandingContent = {
     {
       heading: 'Subjects and pricing at a glance',
       paragraphs: [
-        "Our strongest areas are business, management, marketing, finance and accounting, which suits the many London students on business school and finance-focused courses. We also support health, law, computing, engineering and more than 115 subjects in total.",
+        "Our strongest areas are [business, management](/business-management-assignment-help), [marketing](/marketing-assignment-help), [finance and accounting](/finance-accounting-assignment-help), which suits the many London students on business school and finance-focused courses. We also support [health](/healthcare-nursing-assignment-help), [law](/law-assignment-help), [computing](/computing-it-assignment-help), [engineering](/engineering-assignment-help) and more than 115 subjects in total.",
         "Our assignment help London pricing starts from £20 per 1,000 words for deadlines of seven days or more. Deadlines of 3 to 6 days add 25%, and requests needed within 48 hours add 50%. New customers receive 10% off their first order, and your details and files stay 100% confidential.",
       ],
     },
