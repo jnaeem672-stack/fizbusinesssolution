@@ -3,6 +3,7 @@ import type { LandingContent } from './types';
 export const assignmentHelpManchester: LandingContent = {
   slug: 'assignment-help-manchester',
   locale: 'en',
+  updated: '2026-12-19',
   metaTitle: 'Assignment Help Manchester | Online Support from £20',
   metaDescription:
     "Assignment help Manchester students can use between placements, shifts and lectures. Qualified subject experts, 24/7 WhatsApp. Check your price now.",
@@ -73,7 +74,7 @@ export const assignmentHelpManchester: LandingContent = {
       paragraphs: [
         "The universities in and around the city tend to assess students in noticeably different ways. The University of Manchester is a large research-intensive university, home to the Alliance Manchester Business School, and many of its modules expect extended essays and projects grounded in academic literature and formal research methods.",
         "Manchester Metropolitan University offers a wide range of career-focused degrees, and its business, law and health courses often use applied reports, case studies and portfolio tasks. The University of Salford is known for professional and practice-based programmes in areas such as health, social care, engineering and media, some of them taught at its MediaCityUK campus, where reflective accounts and project reports are common.",
-        'Knowing which style your module follows tells you where to put your effort: depth of reading, quality of application, or honest and well-structured reflection. Your expert reads your brief with this in mind before suggesting an approach.',
+        'Knowing which style your module follows tells you where to put your effort: depth of reading, quality of application, or honest and well-structured reflection. In our experience, Manchester Met and Salford students most often lose marks by writing an applied report like an academic essay, long on theory and short on the practical recommendation the brief actually wanted. Your expert reads your brief with this in mind before suggesting an approach.',
       ],
     },
     {
@@ -86,13 +87,13 @@ export const assignmentHelpManchester: LandingContent = {
     {
       heading: 'What students in Manchester ask us for',
       bullets: [
-        'Essay help Manchester students need for structure, argument and critical evaluation',
-        'Business reports, marketing plans and analysis of real company cases',
-        'Reflective writing for health, nursing and social care placements',
-        'Accounting and finance calculations with clear explanations',
-        'Coding, computing and engineering coursework guidance',
+        '[Essay help](/essay-help) Manchester students need for structure, argument and critical evaluation',
+        '[Business reports](/business-management-assignment-help), marketing plans and analysis of real company cases',
+        'Reflective writing for [health, nursing](/healthcare-nursing-assignment-help) and social care placements',
+        '[Accounting and finance](/finance-accounting-assignment-help) calculations with clear explanations',
+        'Coding, [computing](/computing-it-assignment-help) and engineering coursework guidance',
         'Referencing support in Harvard, APA, MLA, IEEE or OSCOLA',
-        'Proofreading from £12 per 1,000 words for a final polish',
+        '[Proofreading](/proofreading-editing-services) from £12 per 1,000 words for a final polish',
       ],
     },
     {
@@ -137,7 +138,7 @@ export const assignmentHelpManchester: LandingContent = {
       heading: 'Dissertation help Manchester final-year and Master\'s students use',
       paragraphs: [
         "The dissertation is often the single largest piece of work on a degree, and it usually arrives at the same time as exams, job applications and, for international students, visa planning. Breaking it into manageable stages makes a big difference.",
-        "Our experts can guide you through choosing a focused topic, writing a research proposal, structuring a literature review and justifying your methodology. If your project involves data, we provide support with SPSS, Excel, NVivo, Stata and Python. Dissertation help is priced at £30 per 1,000 words, and we have supported more than 350 research projects.",
+        "Our experts can guide you through choosing a focused topic, writing a research proposal, structuring a literature review and justifying your methodology. If your project involves data, we provide support with [SPSS](/spss-help), Excel, [NVivo](/nvivo-thematic-analysis-help), Stata and [Python](/python-stata-help). [Dissertation help](/dissertation-help-uk) is priced at £30 per 1,000 words, and we have supported more than 350 research projects.",
       ],
     },
     {
@@ -155,7 +156,7 @@ export const assignmentHelpManchester: LandingContent = {
     {
       heading: 'International students in Manchester',
       paragraphs: [
-        "Manchester has a large international student community, and adapting to UK academic writing can feel unfamiliar at first. Our online assignment help explains what markers expect, how to paraphrase and cite sources properly, and how to present a critical argument in clear UK English. Everything stays 100% confidential.",
+        "Manchester has a large international student community, and adapting to UK academic writing can feel unfamiliar at first. Our online [assignment help](/assignment-help-uk) explains what markers expect, how to paraphrase and cite sources properly, and how to present a critical argument in clear UK English. Everything stays 100% confidential.",
       ],
     },
     {

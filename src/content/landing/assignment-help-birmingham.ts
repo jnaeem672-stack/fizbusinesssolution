@@ -3,6 +3,7 @@ import type { LandingContent } from './types';
 export const assignmentHelpBirmingham: LandingContent = {
   slug: 'assignment-help-birmingham',
   locale: 'en',
+  updated: '2026-12-19',
   metaTitle: 'Assignment Help Birmingham | Expert Guidance from £20',
   metaDescription:
     "Assignment help Birmingham students can access online, day or night. Master's and PhD experts in 115+ subjects. Message us for 10% off your first order.",
@@ -36,7 +37,7 @@ export const assignmentHelpBirmingham: LandingContent = {
       heading: 'Five Birmingham universities, five different assignment styles',
       paragraphs: [
         'Each university in the city has its own character, and the type of assignment you meet depends a great deal on where and what you study. Understanding the expectations of your institution helps you decide whether to focus on theory, application or reflection.',
-        'Whichever applies to you, your expert adapts the approach to fit, whether that means going deeper into theory, sharpening how you apply a model or making a reflective piece more structured and honest.',
+        'Whichever applies to you, your expert adapts the approach to fit, whether that means going deeper into theory, sharpening how you apply a model or making a reflective piece more structured and honest. In our experience, Aston and UCB students most often lose marks when a placement or applied report drifts into description, telling the story of what happened instead of analysing it against theory.',
       ],
       subsections: [
         {
@@ -146,28 +147,28 @@ export const assignmentHelpBirmingham: LandingContent = {
     {
       heading: 'Business and management: our strongest area',
       paragraphs: [
-        "Birmingham is a major centre for business education, with many students on management, marketing, accounting and finance degrees, as well as programmes that include a year working in industry. Business is also where our experts are most experienced, which makes our assignment help Birmingham business students request especially well suited to these courses.",
-        "Typical requests include strategic analysis using PESTLE, SWOT and Porter's Five Forces, marketing plans, financial statement analysis, HR and organisational behaviour essays, and reflective reports on a placement year.",
+        "Birmingham is a major centre for [business education](/business-management-assignment-help), with many students on management, marketing, accounting and finance degrees, as well as programmes that include a year working in industry. Business is also where our experts are most experienced, which makes our assignment help Birmingham business students request especially well suited to these courses.",
+        "Typical requests include strategic analysis using [PESTLE, SWOT](/blog/swot-and-pestle-analysis-guide) and Porter's Five Forces, marketing plans, financial statement analysis, HR and organisational behaviour essays, and reflective reports on a placement year.",
       ],
     },
     {
       heading: 'Essay help Birmingham students ask for most',
       paragraphs: [
-        "Not every request involves a big project. Many students simply want guidance on how to plan an essay, build an argument or check that their sources are cited correctly. Our online assignment help covers these everyday needs as well.",
+        "Not every request involves a big project. Many students simply want guidance on how to plan an [essay](/essay-help), build an argument or check that their sources are cited correctly. Our online [assignment help](/assignment-help-uk) covers these everyday needs as well.",
       ],
       bullets: [
         'Planning essay structure and building a clear argument',
         'Finding credible academic sources for your topic',
         'Referencing in Harvard, APA, MLA, IEEE or OSCOLA',
-        'A final proofread, from £12 per 1,000 words',
-        'Support across health, law, computing, engineering and 115+ subjects',
+        'A final [proofread](/proofreading-editing-services), from £12 per 1,000 words',
+        'Support across [health](/healthcare-nursing-assignment-help), [law](/law-assignment-help), [computing](/computing-it-assignment-help), [engineering](/engineering-assignment-help) and 115+ subjects',
       ],
     },
     {
       heading: 'Dissertation and MBA support in Birmingham',
       paragraphs: [
-        "Dissertation help Birmingham final-year and postgraduate students use covers each stage of the project, from shaping a research question to analysing data. Our experts work with SPSS, Excel, NVivo, Stata and Python, and we have supported more than 350 research projects. Dissertation guidance is priced at £30 per 1,000 words.",
-        "MBA assignment help Birmingham professionals request often involves combining theory with their own workplace experience. Experts can help you apply frameworks to a real organisation, structure a consultancy report and reflect on leadership in a way that meets postgraduate standards.",
+        "[Dissertation help](/dissertation-help-uk) Birmingham final-year and postgraduate students use covers each stage of the project, from shaping a research question to analysing data. Our experts work with [SPSS](/spss-help), Excel, [NVivo](/nvivo-thematic-analysis-help), Stata and [Python](/python-stata-help), and we have supported more than 350 research projects. Dissertation guidance is priced at £30 per 1,000 words.",
+        "[MBA assignment help](/mba-assignment-help) Birmingham professionals request often involves combining theory with their own workplace experience. Experts can help you apply frameworks to a real organisation, structure a consultancy report and reflect on leadership in a way that meets postgraduate standards.",
       ],
     },
     {

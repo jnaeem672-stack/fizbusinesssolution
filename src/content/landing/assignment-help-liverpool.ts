@@ -3,6 +3,7 @@ import type { LandingContent } from './types';
 export const assignmentHelpLiverpool: LandingContent = {
   slug: 'assignment-help-liverpool',
   locale: 'en',
+  updated: '2026-12-19',
   metaTitle: 'Assignment Help Liverpool | Online Support from £20',
   metaDescription:
     'Assignment help Liverpool students can use for essays, reports, public health and education assignments and dissertations. Expert help and 24/7 WhatsApp.',
@@ -96,7 +97,7 @@ export const assignmentHelpLiverpool: LandingContent = {
         'Structured literature reviews with a clear search strategy',
         'Research proposals with aims, objectives and an appropriate design',
         'Policy and programme evaluations',
-        'Quantitative analysis with SPSS or Stata, or qualitative analysis with NVivo',
+        'Quantitative analysis with [SPSS](/spss-help) or Stata, or qualitative analysis with [NVivo](/nvivo-thematic-analysis-help)',
       ],
     },
     {
@@ -114,10 +115,10 @@ export const assignmentHelpLiverpool: LandingContent = {
     {
       heading: 'Business and management students',
       paragraphs: [
-        'Business and management is one of the most popular subject areas across Liverpool, from undergraduate degrees to MBA and specialist Master\'s programmes. Assessments typically ask you to apply theory to a real organisation, compare options and recommend practical actions supported by evidence, often through case studies, reports and group projects with an individual element.',
+        '[Business and management](/business-management-assignment-help) is one of the most popular subject areas across Liverpool, from undergraduate degrees to MBA and specialist Master\'s programmes. Assessments typically ask you to apply theory to a real organisation, compare options and recommend practical actions supported by evidence, often through case studies, reports and group projects with an individual element.',
       ],
       bullets: [
-        "Strategic analysis with PESTLE, Porter's Five Forces and SWOT",
+        "Strategic analysis with [PESTLE](/blog/swot-and-pestle-analysis-guide), Porter's Five Forces and SWOT",
         'Marketing plans and digital marketing reports',
         'Financial analysis and investment appraisal',
         'HRM, leadership and change management essays',
@@ -126,26 +127,26 @@ export const assignmentHelpLiverpool: LandingContent = {
     {
       heading: 'Sport, health and science reports',
       paragraphs: [
-        'Sport and exercise science, nursing and other science-based courses rely on lab reports, research reports and data analysis. Markers look for a clear method, accurate results, sensible statistical tests and a discussion that links findings back to the literature.',
+        'Sport and exercise science, nursing and other science-based courses rely on lab reports, research reports and data analysis. Markers look for a clear method, accurate results, sensible statistical tests and a discussion that links findings back to the literature. In our experience, the marks in these reports are most often lost in the discussion, where results are restated instead of interpreted, and in a statistical test chosen without checking it fits the data.',
       ],
     },
     {
       heading: 'What Liverpool students ask us for',
       bullets: [
-        'Essays that need a sharper argument and deeper critical evaluation',
-        'Business reports, marketing plans and case study analysis',
-        'Public health and nursing assignments',
+        '[Essays](/essay-help) that need a sharper argument and deeper critical evaluation',
+        '[Business reports](/business-management-assignment-help), marketing plans and case study analysis',
+        'Public health and [nursing](/healthcare-nursing-assignment-help) assignments',
         'Education essays and reflective writing',
-        'Lab and research reports with statistical analysis',
-        'Dissertation proposals, literature reviews and methodology',
-        'A final proofread from £12 per 1,000 words',
+        'Lab and research reports with [statistical analysis](/statistics-assignment-help)',
+        'Dissertation proposals, [literature reviews](/literature-review-help) and methodology',
+        'A final [proofread](/proofreading-editing-services) from £12 per 1,000 words',
       ],
     },
     {
       heading: "Dissertation help for final-year and Master's students",
       paragraphs: [
-        'In Liverpool, dissertations often grow out of practice: a school-based enquiry for trainee teachers, a secondary data or systematic review project in public health, or a sport science study using your own measurements. Our experts help you shape a focused question, build the literature review, justify your method and analyse data with SPSS, Excel, NVivo, Stata or Python.',
-        'Dissertation help is £30 per 1,000 words, and we have supported more than 350 research projects.',
+        'In Liverpool, dissertations often grow out of practice: a school-based enquiry for trainee teachers, a secondary data or systematic review project in public health, or a sport science study using your own measurements. Our experts help you shape a focused question, build the literature review, justify your method and analyse data with [SPSS](/spss-help), Excel, [NVivo](/nvivo-thematic-analysis-help), Stata or [Python](/python-stata-help).',
+        '[Dissertation help](/dissertation-help-uk) is £30 per 1,000 words, and we have supported more than 350 research projects.',
       ],
     },
     {
