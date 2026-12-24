@@ -3,12 +3,14 @@ import type { LandingContent } from './types';
 export const dissertationHelpUk: LandingContent = {
   slug: 'dissertation-help-uk',
   locale: 'en',
-  updated: '2026-12-18',
+  updated: '2026-12-24',
   metaTitle: 'Dissertation Help UK | £30 per 1,000 Words | FIZBS',
   metaDescription:
     'Dissertation help UK at £30 per 1,000 words. PhD-qualified experts and 24/7 WhatsApp support. Get your price today.',
   keywords: [
     'dissertation help UK',
+    'dissertation writing help UK',
+    'dissertation help in UK',
     'dissertation help',
     'thesis help',
     'MBA dissertation help',
@@ -30,8 +32,8 @@ export const dissertationHelpUk: LandingContent = {
     "From choosing your topic to your final submission, get guidance from Master's and PhD-qualified experts, including help with every round of supervisor feedback. One simple rate.",
   highlights: ['£30 per 1,000 words', 'Price shown upfront', '350+ research projects', '24/7 WhatsApp support'],
   intro: [
-    "A dissertation is often the largest piece of work you will produce at university, and it is normal to feel overwhelmed. FIZ Business Solutions (FIZBS) offers dissertation help UK students can rely on, with expert support at each stage from choosing a topic to refining your conclusions.",
-    "We have worked with university students since 2015 and completed more than 350 research projects. Across those projects, the two stages where students most often stall are the methodology, where supervisors ask them to justify rather than describe their choices, and the discussion, where findings have to be argued against the literature rather than simply restated. Our experts understand how UK supervisors and markers assess research, so the guidance you receive is focused and practical.",
+    "A dissertation is often the largest piece of work you will produce at university, and it is normal to feel overwhelmed. FIZ Business Solutions (FIZBS) offers dissertation writing help UK students can rely on, with expert support at each stage from choosing a topic to refining your conclusions.",
+    "As a long-standing provider of dissertation help in the UK, we have worked with university students since 2015 and completed more than 350 research projects. Across those projects, the two stages where students most often stall are the methodology, where supervisors ask them to justify rather than describe their choices, and the discussion, where findings have to be argued against the literature rather than simply restated. Our experts understand how UK supervisors and markers assess research, so the guidance you receive is focused and practical.",
     "Pricing is designed to be fair for long projects. Support costs £30 per 1,000 words, and longer projects save 10% from 8,000 words and 15% from 15,000 words. This page walks you through every step from topic selection to submission, how we help you handle supervisor feedback and prepare for supervisor meetings, each chapter of a typical UK dissertation, common timelines and what markers look for.",
   ],
   sections: [

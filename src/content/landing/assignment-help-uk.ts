@@ -3,13 +3,14 @@ import type { LandingContent } from './types';
 export const assignmentHelpUk: LandingContent = {
   slug: 'assignment-help-uk',
   locale: 'en',
-  updated: '2026-12-18',
+  updated: '2026-12-24',
   metaTitle: 'University Assignment Help UK | Expert Support from £20',
   metaDescription:
     'University assignment help for UK students from £20 per 1,000 words. Master\'s and PhD experts, 24/7 WhatsApp support and 10% off your first order.',
   keywords: [
     'university assignment help UK',
     'assignment help UK',
+    'assignment writer UK',
     'assignment help',
     'essay help UK',
     'coursework help',
@@ -24,7 +25,7 @@ export const assignmentHelpUk: LandingContent = {
   highlights: ['From £20 per 1,000 words', 'Master\'s and PhD experts', '24/7 WhatsApp support', '100% confidential'],
   intro: [
     "Looking for reliable assignment help UK students can trust? FIZ Business Solutions (FIZBS) has supported university students since 2015, and more than 10,000 students have turned to us for guidance on their academic work.",
-    "Whether you are stuck on a tricky essay question, unsure how to structure a report or short on time before a coursework deadline, a qualified subject expert can work on your request and help you move forward with confidence.",
+    "Whether you are stuck on a tricky essay question, unsure how to structure a report or short on time before a coursework deadline, a qualified subject expert works with you as a dedicated assignment writer UK students rely on, helping you move forward with confidence.",
     "Our pricing is simple and transparent. Assignment and essay support starts from £20 per 1,000 words, and you can see your exact price instantly with the calculator on our homepage. Below you will find the types of assignments we support, how UK marking generally works, our step-by-step process and real pricing examples.",
   ],
   sections: [

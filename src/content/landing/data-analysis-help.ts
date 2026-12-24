@@ -3,12 +3,15 @@ import type { LandingContent } from './types';
 export const dataAnalysisHelp: LandingContent = {
   slug: 'data-analysis-help',
   locale: 'en',
-  updated: '2026-10-30',
+  updated: '2026-12-24',
   metaTitle: 'Data Analysis Help | SPSS, NVivo, R and Python',
   metaDescription:
     'Data analysis help for dissertations using SPSS, NVivo, Excel, Stata, Python and R. Clear quotes based on your scope. Message us on WhatsApp today.',
   keywords: [
     'data analysis help',
+    'data analysis assignment help',
+    'quantitative analysis assignment help',
+    'quantitative data analysis support',
     'dissertation data analysis help',
     'statistical analysis help',
     'qualitative data analysis help',
@@ -20,7 +23,7 @@ export const dataAnalysisHelp: LandingContent = {
     'Expert guidance on choosing the right tests, running and interpreting statistics or thematic analysis, and presenting your own collected data clearly in your findings chapter.',
   highlights: ['SPSS, NVivo, R, Python', 'Quantitative and qualitative', 'Quote on WhatsApp', '100% confidential'],
   intro: [
-    'You have collected your survey responses or interview transcripts, and now the real work begins. Our data analysis help supports you in turning your own data into clear, accurate findings that answer your research questions.',
+    'You have collected your survey responses or interview transcripts, and now the real work begins. Whether it is for a dissertation, a research project or a data analysis assignment, our data analysis help supports you in turning your own data into clear, accurate findings that answer your research questions.',
     "FIZ Business Solutions (FIZBS) has supported students since 2015 and completed more than 350 research projects. Our Master's and PhD-qualified experts work with SPSS, Excel, NVivo, Stata, Python and R, and they explain each step so you understand and can discuss every result in your dissertation.",
     'Your subject expert works on your request with you, from cleaning and coding the dataset to choosing tests, reading the output and writing up what it means. We only work with data you have genuinely collected or legitimately obtained: we never create, alter or invent data, participants or results.',
     'Students come to us with all kinds of projects: a 150-response questionnaire on online shopping behaviour, twelve interviews with nurses about burnout, or ten years of company financial data from annual reports. Whatever the size, data analysis help works best when it starts early, before deadlines leave little time to fix coding errors or gaps in the dataset.',
@@ -29,7 +32,7 @@ export const dataAnalysisHelp: LandingContent = {
     {
       heading: 'What our data analysis help covers',
       paragraphs: [
-        'Support can cover the whole analysis or a single stage where you are stuck. Many students only need help with one tricky test or with turning their output into a readable chapter.',
+        'Support can cover the whole analysis or a single stage where you are stuck. From full quantitative data analysis support to help with one tricky test, many students come to us for quantitative analysis assignment help as well as dissertation work, or simply to turn their output into a readable chapter.',
       ],
       bullets: [
         'Data cleaning, coding and checking for missing values and outliers',
@@ -88,7 +91,7 @@ export const dataAnalysisHelp: LandingContent = {
         'R for statistics and publication-quality graphics',
       ],
       paragraphs: [
-        'If your module requires a particular package, tell us at the start — we also offer dedicated [Excel data analysis help](/excel-data-analysis-help) and [Python, R and Stata support](/python-stata-help). Your expert can also show you where each result sits in the output, so you can rerun or adjust the analysis yourself if your supervisor asks for changes.',
+        'If your module requires a particular package, tell us at the start, and we also offer dedicated [Excel data analysis help](/excel-data-analysis-help) and [Python, R and Stata support](/python-stata-help). Your expert can also show you where each result sits in the output, so you can rerun or adjust the analysis yourself if your supervisor asks for changes.',
       ],
     },
     {
@@ -122,7 +125,7 @@ export const dataAnalysisHelp: LandingContent = {
         'Drawing causal conclusions from correlational data',
       ],
       paragraphs: [
-        'Spotting these errors needs experience with both statistics and academic marking. Data analysis help from a researcher who knows what examiners expect can catch them before they cost you marks.',
+        'Spotting these errors needs experience with both statistics and academic marking. In our experience, the single most common one is reporting a p-value with no effect size, so the marker cannot tell whether a significant result is actually meaningful. Data analysis help from a researcher who knows what examiners expect catches these before they cost you marks.',
       ],
     },
   ],
