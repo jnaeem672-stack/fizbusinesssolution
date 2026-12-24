@@ -3,12 +3,14 @@ import type { LandingContent } from './types';
 export const cipsAssignmentHelp: LandingContent = {
   slug: 'cips-assignment-help',
   locale: 'en',
-  updated: '2026-11-14',
+  updated: '2026-12-24',
   metaTitle: 'CIPS Assignment Help | Level 4, 5 and 6 Procurement',
   metaDescription:
     'CIPS assignment help for Level 4, 5 and 6 procurement and supply units (L4M, L5M, L6M). Support with written, assignment-assessed work from £20 per 1,000 words.',
   keywords: [
     'CIPS assignment help',
+    'CIPS assignment help services',
+    'CIPS assignment writing',
     'CIPS Level 4 assignment help',
     'CIPS Level 5 assignment help',
     'CIPS Level 6 assignment help',
@@ -22,7 +24,7 @@ export const cipsAssignmentHelp: LandingContent = {
     'Expert guidance for CIPS Level 4, 5 and 6 qualifications, with support for the written, assignment-assessed work that asks you to apply procurement theory to your own organisation.',
   highlights: ['From £20 per 1,000 words', 'Procurement specialists', 'Level 4, 5 and 6', '24/7 WhatsApp support'],
   intro: [
-    'CIPS assignment help from FIZ Business Solutions (FIZBS) supports students working towards Chartered Institute of Procurement & Supply qualifications, the professional route that leads to MCIPS membership. Most CIPS learners are buyers, procurement officers and supply chain professionals studying while they work, in the UK and across the Gulf. Procurement and supply sit alongside our [supply chain and logistics support](/supply-chain-logistics-assignment-help), and we have helped students since 2015.',
+    'Our CIPS assignment help services from FIZ Business Solutions (FIZBS) support students working towards Chartered Institute of Procurement & Supply qualifications, the professional route that leads to MCIPS membership, with dedicated help for CIPS assignment writing at Level 4, 5 and 6. Most CIPS learners are buyers, procurement officers and supply chain professionals studying while they work, in the UK and across the Gulf. Procurement and supply sit alongside our [supply chain and logistics support](/supply-chain-logistics-assignment-help), and we have helped students since 2015.',
     'This page sets out exactly how CIPS is assessed, the module codes we support at each level, and three worked examples that show how to structure a strong answer. Our help is limited to the written, assignment-assessed work and to preparation: we never sit or complete a CIPS examination.',
     'Support starts from £20 per 1,000 words, and the instant calculator on this page shows your price in seconds. The team confirms the final figure after reviewing your brief.',
   ],
@@ -172,7 +174,7 @@ export const cipsAssignmentHelp: LandingContent = {
       heading: 'Applying CIPS theory to your own organisation',
       paragraphs: [
         'Many CIPS questions reward answers grounded in a real organisation, often your own employer. This is a strength if you use it well, but it can be hard to turn day-to-day procurement into an academic answer that still protects commercial information.',
-        'Our experts help you choose suitable examples, apply a model to them and keep supplier names, prices and contract details anonymous, so your answer is specific without exposing anything sensitive.',
+        'Our experts help you choose suitable examples, apply a model to them and keep supplier names, prices and contract details anonymous, so your answer is specific without exposing anything sensitive. In our experience, the CIPS answers that score best apply one model well to a real purchase, rather than listing four models at the surface, which is the single most common reason a capable procurement professional loses marks.',
       ],
     },
     {
