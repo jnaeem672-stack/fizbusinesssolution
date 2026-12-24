@@ -729,3 +729,16 @@ generator as tools people link to.
   - Next (approved plan): OSCOLA referencing guide /blog/oscola-referencing-guide (own words; Oxford guide is
     CC BY-NC-SA, do not copy text). Indexing batch 2 scheduled 28 Oct 13:00 PKT (tool first).
   - Upwork: owner asked; explained Upwork bans work students submit for credit; proofreading, research, tutoring OK.
+
+- 24 Dec (keyword batch from Website_Analysis Google Sheet; all built clean tsc+build, deployed to main):
+  - EN batch (5 pages, target keywords from sheet + 1 first-hand "experience" note + freshness 2026-12-24):
+    /education-assignment-help (education assignment help services, assignment helpers, advance study assignment),
+    /cips-assignment-help (CIPS assignment help services, CIPS assignment writing),
+    /data-analysis-help (data analysis assignment help, quantitative analysis assignment help, quantitative data
+    analysis support; also fixed a stray em dash), /assignment-help-uk (assignment writer UK),
+    /dissertation-help-uk (dissertation writing help UK, dissertation help in UK). Commit e883ea3.
+  - AR batch (5 country pages): added colloquial/transliterated search terms students actually type
+    (حل اسايمنت، اسايمنت بالانجليزي، مساعدة في الاسايمنت) to keywords + English-assignments section, kept in
+    help/guidance framing; freshness 2026-12-24. Pages: Saudi, Qatar, Kuwait, Egypt, Oman. Commit a3db64c.
+  - PENDING INDEXING (do when chat is linked to owner's computer / browser available): request indexing in GSC
+    (sajjadakbarali5) for the 10 changed URLs above. Quota ~5-10/day, so spread across days. EN first (higher value).
