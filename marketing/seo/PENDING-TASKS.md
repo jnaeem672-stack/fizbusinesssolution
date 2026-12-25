@@ -742,3 +742,12 @@ generator as tools people link to.
     help/guidance framing; freshness 2026-12-24. Pages: Saudi, Qatar, Kuwait, Egypt, Oman. Commit a3db64c.
   - PENDING INDEXING (do when chat is linked to owner's computer / browser available): request indexing in GSC
     (sajjadakbarali5) for the 10 changed URLs above. Quota ~5-10/day, so spread across days. EN first (higher value).
+
+- 25 Dec (INDEXING DONE): Requested indexing in GSC (domain property sc-domain:fizbusinessolutions.com,
+  browser cebf5724 = sajjadakbarali5) for all 10 of the 24 Dec keyword-batch pages. All returned
+  "Indexing requested / added to priority crawl queue", no quota exceeded. URLs:
+  EN: /education-assignment-help, /cips-assignment-help, /data-analysis-help, /assignment-help-uk,
+  /dissertation-help-uk. AR: /ar/assignment-help-saudi-arabia, /ar/assignment-help-qatar,
+  /ar/assignment-help-kuwait, /ar/assignment-help-egypt, /ar/assignment-help-oman.
+  All 10 were already "URL is on Google / indexed"; re-requested so Google re-crawls the updated content.
+  No indexing backlog remaining. Next: check in a few days whether impressions/positions move.
